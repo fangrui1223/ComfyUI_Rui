@@ -33,10 +33,10 @@ class UiNodeTests(unittest.TestCase):
         self.assertEqual(RuiUniversalSlider().execute(3.6, "int"), (4,))
         self.assertEqual(RuiUniversalSlider().execute(3.6, "float"), (3.6,))
 
-    def test_text_output_matches_comfyroll_text_contract(self):
-        text, show_help = RuiText().get_text("复古港风女孩")
-        self.assertEqual(text, "复古港风女孩")
-        self.assertIn("#cr-text", show_help)
+    def test_text_has_only_text_output(self):
+        self.assertEqual(RuiText().get_text("复古港风女孩"), ("复古港风女孩",))
+        self.assertEqual(RuiText.RETURN_NAMES, ("text",))
+        self.assertEqual(len(RuiText.RETURN_TYPES), 1)
 
     def test_integer_to_boolean_with_invert(self):
         node = RuiIntToBoolean()

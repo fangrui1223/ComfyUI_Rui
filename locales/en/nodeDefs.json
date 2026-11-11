@@ -20,6 +20,6 @@
   "RuiUniversalSlider": {"display_name":"Rui Universal Slider","inputs":{"value":{"name":"Value"},"output_type":{"name":"Output type"}},"outputs":{"0":{"name":"Output"}}},
   "RuiSelector": {"display_name":"Rui Selector","inputs":{"label":{"name":"Current label"},"_rui_settings":{"name":"Settings"}},"outputs":{"0":{"name":"Value"}}},
   "RuiTitle": {"display_name":"Rui Title"},
-  "RuiText": {"display_name":"Rui Text","inputs":{"text":{"name":"Text"}},"outputs":{"0":{"name":"Text"},"1":{"name":"Show help"}}},
+  "RuiText": {"display_name":"Rui Text","inputs":{"text":{"name":"Text"}},"outputs":{"0":{"name":"Text"}}},
   "RuiIntToBoolean": {"display_name":"Rui Integer To Boolean","inputs":{"value":{"name":"Integer"},"invert":{"name":"Invert"}},"outputs":{"0":{"name":"Boolean"}}}
 }

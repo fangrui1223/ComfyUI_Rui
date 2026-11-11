@@ -164,6 +164,8 @@ app.registerExtension({
 
     nodeType.prototype.onConfigure = function () {
       const result = onConfigure?.apply(this, arguments);
+      const helpSlot = this.outputs.findIndex((output) => output.name === "show_help");
+      if (helpSlot !== -1) this.removeOutput(helpSlot);
       this._ruiTextConfigured = true;
       scheduleSetup(this);
       return result;

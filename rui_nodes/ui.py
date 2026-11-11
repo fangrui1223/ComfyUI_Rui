@@ -51,13 +51,13 @@ class RuiText:
             },
         }
 
-    RETURN_TYPES = (ANY, "STRING")
-    RETURN_NAMES = ("text", "show_help")
+    RETURN_TYPES = (ANY,)
+    RETURN_NAMES = ("text",)
     FUNCTION = "get_text"
     CATEGORY = "Rui/Text"
 
     def get_text(self, text):
-        return (text, "https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes/wiki/Other-Nodes#cr-text")
+        return (text,)
 
 
 class RuiUniversalSlider:

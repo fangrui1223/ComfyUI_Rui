@@ -20,6 +20,6 @@
   "RuiUniversalSlider": {"display_name":"Rui 万能滑条","inputs":{"value":{"name":"数值"},"output_type":{"name":"输出类型"}},"outputs":{"0":{"name":"输出"}}},
   "RuiSelector": {"display_name":"Rui 选择器","inputs":{"label":{"name":"当前标签"},"_rui_settings":{"name":"设置"}},"outputs":{"0":{"name":"数值"}}},
   "RuiTitle": {"display_name":"Rui 注释与标题"},
-  "RuiText": {"display_name":"Rui 文本","inputs":{"text":{"name":"文本"}},"outputs":{"0":{"name":"文本"},"1":{"name":"显示帮助"}}},
+  "RuiText": {"display_name":"Rui 文本","inputs":{"text":{"name":"文本"}},"outputs":{"0":{"name":"文本"}}},
   "RuiIntToBoolean": {"display_name":"Rui 整数转布尔","inputs":{"value":{"name":"整数"},"invert":{"name":"反转"}},"outputs":{"0":{"name":"布尔"}}}
 }
