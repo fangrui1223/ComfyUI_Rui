@@ -78,11 +78,11 @@ def _unique_file_path(target_dir, filename):
 
     return candidate
 
-def _directory_stamp(path):
+def _directory_stamp(path, include_subfolders=True):
     if not os.path.exists(path):
         return 0
     mtime = os.stat(path).st_mtime_ns
-    if not os.path.isdir(path):
+    if not include_subfolders or not os.path.isdir(path):
         return mtime
     with os.scandir(path) as entries:
         subfolders = tuple(sorted((entry.name, entry.stat().st_mtime_ns) for entry in entries if entry.is_dir()))
@@ -1139,7 +1139,8 @@ class RuiLightForEnd:
         graph = self._copy_loop_graph(dynprompt, contained, unique_id)
         new_start = graph.lookup_node(start_node_id)
         new_start.set_input("start_index", next_index)
-        new_start.set_input("total", total)
+        if "total" in dynprompt.get_node(start_node_id)["inputs"]:
+            new_start.set_input("total", total)
 
         new_end = graph.lookup_node("Recurse")
         return {

@@ -1,4 +1,9 @@
 {
+  "RuiImagePathReader": {"display_name":"Rui 图片路径读取","inputs":{"source_path":{"name":"图片或目录路径"},"skip_last_n":{"name":"每组跳过末尾张数"},"current_folder_only":{"name":"仅当前目录"}},"outputs":{"0":{"name":"图片分组"}}},
+  "RuiImagePairPlan": {"display_name":"Rui 匹配计划","inputs":{"groups_a":{"name":"A 区图片分组"},"groups_b":{"name":"B 区图片分组"},"match_mode":{"name":"组内匹配方式","options":{"cycle_shorter":"顺序匹配，少的一侧循环","strict_one_to_one":"严格一一对应","flat_by_folder":"平铺图按组分配"}}},"outputs":{"0":{"name":"配对计划"},"1":{"name":"配对总数"}}},
+  "RuiImagePairLoopStart": {"display_name":"Rui 配对循环开始","inputs":{"pair_plan":{"name":"配对计划"},"start_index":{"name":"开始编号"}},"outputs":{"0":{"name":"循环控制"},"1":{"name":"当前编号"},"2":{"name":"总次数"},"3":{"name":"A 区图片路径"},"4":{"name":"B 区图片路径"},"5":{"name":"当前组编号"},"6":{"name":"组内编号"}}},
+  "RuiTextFolderReader": {"display_name":"Rui 按编号读取文本","inputs":{"text_directory":{"name":"TXT 目录"},"index":{"name":"编号"}},"outputs":{"0":{"name":"文本"}}},
+  "RuiTextLinePicker": {"display_name":"Rui 文本分割取条","inputs":{"index":{"name":"编号"},"file_path":{"name":"TXT 文件路径"},"text":{"name":"上游文本"}},"outputs":{"0":{"name":"文本"}}},
   "RuiDirectorySync": {"display_name":"Rui 双目录同步遍历","inputs":{"dir_A":{"name":"A区目录"},"dir_B":{"name":"B区目录"},"global_index":{"name":"当前编号"}},"outputs":{"0":{"name":"A区图片路径"},"1":{"name":"B区图片路径"}}},
   "RuiImageLoader": {"display_name":"Rui 路径图像加载器","inputs":{"image":{"name":"图像"},"image_path":{"name":"图像路径"}},"outputs":{"0":{"name":"图像"},"1":{"name":"遮罩"},"2":{"name":"文件名"}}},
   "RuiImageSaver": {"display_name":"Rui 图像保存器","inputs":{"images":{"name":"图像"},"image_path_A":{"name":"源图像路径"},"dir_C":{"name":"保存目录"},"save_format":{"name":"保存格式"},"quality":{"name":"质量"},"copy_to_comfy_output":{"name":"复制到 ComfyUI 输出"}}},
